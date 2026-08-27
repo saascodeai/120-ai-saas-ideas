@@ -1,6 +1,6 @@
 # 120 SaaS ideas from Genesis
 
-[![ideas invented](https://img.shields.io/endpoint?url=https%3A%2F%2Fsaascode.ai%2Fapi%2Fgenesis%2Fcount%3Fformat%3Dshield&style=for-the-badge)](https://saascode.ai/genesis)
+[![ideas invented](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsaascode.ai%2Fapi%2Fgenesis%2Fcount&query=%24.data.bank&suffix=%2B&label=ideas%20invented&color=brightgreen&style=for-the-badge)](https://saascode.ai/genesis)
 [![categories](https://img.shields.io/badge/categories-27-6366f1?style=for-the-badge)](https://saascode.ai/genesis)
 
 ## 120 AI SaaS Ideas — Free Markdown Briefs for Founders, Developers, and Coding Agents

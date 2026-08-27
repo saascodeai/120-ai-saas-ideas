@@ -11,6 +11,8 @@ This is a public release from **Genesis**, the invention engine inside [saascode
 
 Browse the briefs below, or take the whole set at once from `ideas.json`. Each brief links to its live Genesis record, where the sources, connections, and related opportunities keep moving after this snapshot.
 
+The repository export omits Genesis scoring and run metadata. Live records may include curation context alongside current sources, connections, and related opportunities.
+
 ## Machine-readable schema
 
 Every idea Markdown file uses the same YAML frontmatter fields and types:
@@ -35,7 +37,7 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 
 ### Real Estate & Property Management (6)
 
-- [DelistGuard](ideas/real-estate-property-management/delistguard.md) — A multi-country EU short-term-rental compliance control plane that verifies each listing against its national registry, injects the registration number into Airbnb, Booking and Vrbo, runs the monthly platform transmissions, and scores every listing's delisting risk.
+- [DelistGuard](ideas/real-estate-property-management/delistguard.md) — A multi-country EU short-term-rental compliance control plane that verifies each listing against its national registry, injects required registration data into major booking platforms, runs monthly transmissions, and assesses delisting risk.
 - [Fairhouse](ideas/real-estate-property-management/fairhouse.md) — A fair-housing compliance monitor that continuously runs a HUD-aligned protected-class test suite against a property manager's deployed AI leasing chatbot, logs every discriminatory response in HUD format, and produces a court-ready remediation packet.
 - [FairPriceLedger](ideas/real-estate-property-management/fairpriceledger.md) — A tamper-evident evidence ledger that documents independent rent decisions and turns their inputs, overrides, and rationale into litigation-ready exhibits.
 - [Hudvouch](ideas/real-estate-property-management/hudvouch.md) — A HUD Section 8 and LIHTC compliance agent built for the 1-50 unit landlord -- the operator who carries the same audit exposure as an institution with none of the back office to absorb it.
@@ -51,8 +53,8 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 
 ### E-commerce, Retail & DTC (4)
 
-- [AgentShelf](ideas/ecommerce-retail-dtc/agentshelf.md) — Catalog-enrichment and agent-readiness SaaS for non-Shopify merchants that generates Schema.org structured data, GS1 attributes, and hosted agent-discovery endpoints, filling the gap an enterprise-floor incumbent leaves open.
-- [AISearchProof](ideas/ecommerce-retail-dtc/aisearchproof.md) — Continuous AI-search visibility scoring across ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews, paired with content fixes tuned to a regulated DTC brand's FDA/FTC constraints.
+- [AgentShelf](ideas/ecommerce-retail-dtc/agentshelf.md) — Catalog-enrichment and agent-readiness SaaS for non-Shopify merchants that generates the cited source structured data, GS1 attributes, and hosted agent-discovery endpoints, filling the gap an enterprise-floor incumbent leaves open.
+- [AISearchProof](ideas/ecommerce-retail-dtc/aisearchproof.md) — Continuous AI-search visibility monitoring across major answer engines, paired with content fixes tuned to a regulated DTC brand's FDA and FTC constraints.
 - [ComplyShelf](ideas/ecommerce-retail-dtc/complyshelf.md) — A Shopify-native compliance hub that unifies COA management, FSMA 204 lot traceability, MoCRA registration, EPR packaging reporting, and retailer label compliance into one embedded app.
 - [Midplus](ideas/ecommerce-retail-dtc/midplus.md) — A single Shopify-layered app that gives mid-market merchants B2B tiered pricing, custom order-logic, a multi-brand dashboard, and approval-routed checkout for $249-449/mo instead of jumping to $2,300/mo Plus.
 
@@ -60,7 +62,7 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 
 - [ActorTrail](ideas/hr-payroll-talent/actortrail.md) — A drop-in attribution and audit-trail layer that sits between any AI agent and a mid-market HRIS's write surface, logging who, what, when, why, and on whose authority every change was made.
 - [BannerTime](ideas/hr-payroll-talent/bannertime.md) — A certified Ellucian Ethos integration that connects modern time-tracking to Banner payroll for higher-ed institutions, with FERPA-safe student-worker handling and multi-bargaining-unit support.
-- [Cohortgap](ideas/hr-payroll-talent/cohortgap.md) — An EU Pay Transparency Directive compliance API and workbench for large EU enterprises on mid-market HRIS (Personio, HiBob, Factorial) that turns any HRIS export into the statutory gap report in each member state's specific format, plus a cohort-anonymized, auditor-ready verification packet.
+- [Cohortgap](ideas/hr-payroll-talent/cohortgap.md) — An EU Pay Transparency Directive compliance API and workbench for large enterprises on mid-market HR systems that turns any export into country-specific statutory gap reports and an anonymized auditor packet.
 - [ReclassRush](ideas/hr-payroll-talent/reclassrush.md) — Upload a 1099 contractor roster, score every worker against the DOL two-core-factor test, and walk out with a defensible documentation package and a retroactive-tax-exposure number per worker.
 
 ### Legal, Compliance & RegTech (4)
@@ -68,7 +70,7 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 - [Agentmsa](ideas/legal-compliance-regtech/agentmsa.md) — A bilateral AI-agent agreement workspace that compares seller and buyer positions, routes counsel review, and maps selected obligations to runtime evidence.
 - [Cohesa](ideas/legal-compliance-regtech/cohesa.md) — A compliance-as-a-dependency library that makes EU AI Act, GDPR, and DORA obligations the default path for enterprise AI agent development, with a hosted dashboard for the compliance officer who has to sign off.
 - [Stewardpath](ideas/legal-compliance-regtech/stewardpath.md) — A neutral middleware layer that bolts AI agents onto the audit platforms a Fortune 500 team already runs, instead of asking them to replace a five-year GRC contract.
-- [Validora](ideas/legal-compliance-regtech/validora.md) — An OSCAL-first continuous controls monitoring platform for mid-market enterprises stuck in the gap between Vanta's startup tier and RegScale's Fortune-500 tier.
+- [Validora](ideas/legal-compliance-regtech/validora.md) — An OSCAL-first continuous controls monitoring platform for mid-market enterprises underserved by both startup compliance tools and Fortune-500 suites.
 
 ### Customer Support & Success (4)
 
@@ -81,7 +83,7 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 
 - [Adveritas](ideas/marketing-growth/adveritas.md) — A pre-publish compliance gate that runs an agency's AI ad creative through detection and per-jurisdiction disclosure, then seals a court-admissible audit bundle before the asset goes live.
 - [BrandCadence](ideas/marketing-growth/brandcadence.md) — White-labeled agency client reporting delivered as the product itself: a per-client weekly plain-English email plus a private MCP endpoint the client's own AI can query, with the agency owning the brand, the domain, and the conversation.
-- [Gravitymark](ideas/marketing-growth/gravitymark.md) — A GEO agent for marketplace listings that crawls AI shopping answers daily, rewrites Amazon, Etsy, and Shopify listings to surface in ChatGPT, Perplexity, Gemini, and Claude, writes the changes back through the marketplace APIs, and reports mention-rate week over week.
+- [Gravitymark](ideas/marketing-growth/gravitymark.md) — A GEO agent for marketplace listings that monitors AI shopping answers, rewrites catalog content, syncs changes through marketplace APIs, and reports mention-rate trends.
 - [SpendSteward](ideas/marketing-growth/spendsteward.md) — A multi-client governance gate that sits between client AI agents and ad-platform write-APIs: every campaign edit is approval-gated, every approved write carries a per-client signed receipt, and a spend-anomaly circuit breaker stops the runaway.
 
 ### Fintech & Payments (5)
@@ -176,7 +178,7 @@ The same 120 records, including their Markdown bodies and local paths, are avail
 
 - [Casperkit](ideas/web3-on-chain-infrastructure/casperkit.md) — A MiCA data-compliance kit for EU-licensed crypto-asset service providers — pre-built ESMA transparency schemas, transaction-data export pipelines, and submission routing, priced for the firms the enterprise vendors price out.
 - [Compspect](ideas/web3-on-chain-infrastructure/compspect.md) — Continuous monitoring for regulated firms running autonomous on-chain agents, joining agent decisions to transactions and mapping the evidence across MiCA, the EU AI Act, and FINRA supervision.
-- [Reconcilent](ideas/web3-on-chain-infrastructure/reconcilent.md) — A multi-source on-chain intelligence API that runs the same query across Nansen, Dune, DeFiLlama, Glassnode and Token Metrics, resolves where they disagree, and returns a single signal with an LP-explainable methodology-delta report.
+- [Reconcilent](ideas/web3-on-chain-infrastructure/reconcilent.md) — A multi-source on-chain intelligence API that runs the same query across major data providers, resolves disagreements, and returns one signal with an LP-explainable methodology-delta report.
 - [Treasuryforge](ideas/web3-on-chain-infrastructure/treasuryforge.md) — A USDC and stablecoin treasury manager for professional-services firms with on-chain clients: automated reconciliation against QuickBooks and Xero, a multi-sig partner approval queue, FX cost-basis tracking, and an accountant-ready export.
 
 ### Project & Workflow Operations (6)

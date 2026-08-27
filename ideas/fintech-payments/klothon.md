@@ -6,54 +6,66 @@ tags:
   - "fintech"
   - "payments"
 buyer:
-  name: "The finance, payments, operations, or controllership leader at a marketplace or agent-services platform settling multi-party transactions across digital-asset and conventional rails."
-why_now: "The supplied research confirms a design-partner reconciliation product for fintech processor data, an older bank and payout reconciliation product, and infrastructure supporting more than sixty networks including the four proposed. It finds no direct product combining agent-payment proofs with chain events. The source's large annualized volume and agent counts are not corroborated in the research and should not drive the business case until independently verified."
+  name: "finance, payments, operations, or controllership leader at a marketplace or agent-services platform settling"
+why_now: "The supplied research confirms a design-partner reconciliation product for fintech processor data, an older bank and payout reconciliation product, and infrastructure supporting more than sixty networks including the four proposed"
 market_signal:
   summary: "A live fintech reconciliation product supports multi-party processor data"
   source: "Kosha research from the cited research"
   date: "2026-04-24"
-price_band: "Controller / Head of Finance Ops at marketplace operator processing $1M+/mo USDC.; Tier: $499/mo (under $1M USDC monthly), $1,999/mo ($1M-$10M), $9,999/mo+ ($10M+).; Per-tx surcharge $0.005 over base tier — anchored to Kosha's \"100K+ transactions monthly\" baseline"
+price_band: "$499–$9,999/month"
 canonical_url: "https://saascode.ai/genesis/klothon"
 ---
 
 # Klothon
 
-A multi-party reconciliation workspace for agent-payment marketplaces that links protocol proofs and chain events to facilitator, processor, fee, seller-payout, refund, tax, and accounting records.
+> A multi-party reconciliation workspace for agent-payment marketplaces that links protocol proofs and chain events to facilitator, processor, fee, seller-payout, refund, tax, and accounting records.
 
-[Read Klothon on SaaSCode](https://saascode.ai/genesis/klothon)
+[View the live Genesis record on saascode.ai](https://saascode.ai/genesis/klothon)
 
-## The opportunity
+## 1. The opportunity
 
 Two live reconciliation products validate multi-party matching for conventional payment data, while multi-chain infrastructure makes agent-payment events accessible. Neither identified competitor handles the proposed chain-event and protocol-proof combination. Klothon's product is an evidence graph and exception workflow, not automatic accounting: preserve raw source lineage and finality, normalize identities and money movement, run deterministic matching before probabilistic suggestions, and let authorized finance owners approve journal exports.
 
-## Why now
+## 2. Why now
 
 The supplied research confirms a design-partner reconciliation product for fintech processor data, an older bank and payout reconciliation product, and infrastructure supporting more than sixty networks including the four proposed. It finds no direct product combining agent-payment proofs with chain events. The source's large annualized volume and agent counts are not corroborated in the research and should not drive the business case until independently verified.
 
-## Who buys
+## 3. How it's solved today
 
-The finance, payments, operations, or controllership leader at a marketplace or agent-services platform settling multi-party transactions across digital-asset and conventional rails.
+Operators export processor, facilitator, wallet, chain-indexer, marketplace, payout, bank, tax, and accounting records into warehouses and spreadsheets. Finance teams create composite keys, compare amounts and times, investigate exceptions, post journals, and reopen prior periods when reversals arrive. Conventional tools assume processor tables or files. Chain explorers show transfers but not necessarily the commercial intent, marketplace fee, seller obligation, tax policy, or accounting dimensions behind them.
 
-## Product direction
+## 4. The differential angle
 
-Multi-party reconciliation for x402/AP2 agent transaction streams — what Kosha is building for human-CSV BaaS reconciliation, Klothon does for blockchain event logs of agent payments. Ingests on-chain payment events (Base, Polygon, Arbitrum, Solana), x402 proofs from facilitators, fiat-leg events from Stripe/PSP webhooks, and cross-references against marketplace operator fee retention, seller payout schedules, and tax-withholding ledgers. Daily 3-way and 5-way reconciliation reports with auto-generated journal entries for QuickBooks, NetSuite, Xero.
+Klothon stores each source event immutably with provider, network, environment, account, transaction or proof identifier, block and finality state, asset, amount, fee, currency valuation source and time, parties, timestamps, payload hash, and ingestion version. A normalized money-movement graph links request, authorization, proof, transfer, facilitator fee, marketplace retention, seller payable, payout, refund, dispute, tax line, and bank settlement. Deterministic rules match exact identifiers and amounts; fuzzy candidates retain score and reviewer decision. Proposed journals cite accounting policy and never post without authorized approval.
 
-- An immutable source layer for agent intent, protocol proof, facilitator response, chain event, processor event, marketplace fee, seller payout, refund, tax, and accounting export
-- Deterministic and reviewer-approved probabilistic matching with explicit finality, duplication, reversal, currency, fee, timing, and identity evidence
-- Exception queues and proposed journal entries whose accounting policy, period, dimensions, tax treatment, approval, posting result, and reversal remain visible
+## 5. Who pays, and why
 
-## Proposed price band
+The buyer is the finance, payments, operations, or controllership leader at a marketplace or agent-services platform settling multi-party transactions across digital-asset and conventional rails. A multi-chain provider's free and ninety-nine-dollar plans are observed market references, not fixed product pricing. Reconciliation competitors publish no directly comparable price. Buyers pay to close daily, explain breaks, track liabilities and fees, shorten investigation, and preserve evidence behind approved books.
 
-Controller / Head of Finance Ops at marketplace operator processing $1M+/mo USDC.; Tier: $499/mo (under $1M USDC monthly), $1,999/mo ($1M-$10M), $9,999/mo+ ($10M+).; Per-tx surcharge $0.005 over base tier — anchored to Kosha's "100K+ transactions monthly" baseline
+**Buyer psychology:** the buyer wants every unexplained amount to have an owner and source. They value deterministic matches, reversibility, and accounting-policy visibility. They will reject a wallet address treated as verified legal identity, an unfinalized event booked as settled, an exchange-rate guess hidden in a journal, or an AI match posted without review.
 
-## Market signal
+## 6. Domain constraints & messy reality
 
-A live fintech reconciliation product supports multi-party processor data
+Networks differ in confirmation, finality, reorganization, failed transactions, logs, fees, token standards, decimals, addresses, programs, and indexing. Protocol proofs can be replayed, duplicated, incomplete, or disconnected from settlement. Facilitators and processors use different clocks and identifiers. Splits, partial fills, tips, credits, refunds, disputes, payout holds, reserves, withholding, gas, bridge fees, exchange rates, and multi-currency accounting complicate equality. Tax characterization and accounting policy depend on entity, jurisdiction, asset, principal-versus-agent analysis, contracts, and qualified judgment. Sanctions, custody, money transmission, privacy, security, and record retention may apply.
 
-Source: Kosha research from the cited research
+## 7. What "working" looks like
 
-Signal date: 2026-04-24
+A marketplace ingests one protocol, one network, one facilitator, its fee ledger, and one payout rail. Raw totals reconcile. Exact matches close automatically under approved rules; ambiguous splits enter a queue with source evidence. Finance approves a proposed journal, posts it through a controlled connector, and reconciles the posting result. A later reversal creates linked entries. It is not working if reorgs disappear, unmatched items are force-matched, an address becomes a taxpayer identity, or a journal is posted before policy and period approval.
 
-## Full page
+## 8. Adjacent variants
 
-[Explore the complete Klothon page on saascode.ai](https://saascode.ai/genesis/klothon).
+**Paytick** supplies confirmation events, **Tarn** covers payouts, and **Kosha** validates the conventional multi-party shape. Klothon owns the chain-and-agent-payment reconciliation graph and approved accounting handoff.
+
+## 9. Open questions to resolve before you build
+
+- **First rail.** Choose protocol, network, asset, facilitator, marketplace model, payout rail, volume, and close process.
+- **Sources.** Verify official interfaces, webhooks, backfill, finality, reorgs, quotas, signatures, and retention.
+- **Identity.** Map agent, wallet, merchant, seller, customer, processor, facilitator, legal entity, and accounting counterparty.
+- **Matching.** Define exact rules, tolerances, time windows, splits, fees, duplicates, reversals, confidence, and reviewer authority.
+- **Accounting.** Establish principal-versus-agent policy, accounts, dimensions, valuations, periods, approvals, posting, and reversal.
+- **Tax and regulation.** Validate withholding, reporting, custody, money transmission, sanctions, privacy, and jurisdictional scope.
+- **Evaluation.** Compare unexplained rate, false matches, close time, review effort, and journal accuracy against the current process.
+
+## 10. How to use this with your AI
+
+Treat this as a direction brief, not accounting, tax, legal, or payment advice. Have your AI restate the first rail, source evidence, finality, identity mapping, matching rules, accounting policy, approval chain, and reversal behavior. Reconcile in shadow mode for a complete close before enabling journal export.
